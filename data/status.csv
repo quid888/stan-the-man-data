@@ -469,3 +469,55 @@ run_utc,source,item,ok,rows,note
 2026-11-28 06:18,scores,SIKA.SW,1,1,"Wonderful business, wait for the price"
 2026-11-28 06:18,scores,VIB3.DE,1,1,Pass: neither great nor cheap enough
 2026-11-28 06:18,scores,BOY.L,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:26,prices,NESN.SW,1,9439,last 2026-11-30
+2026-11-30 23:26,prices,SGSN.SW,1,8071,last 2026-11-30
+2026-11-30 23:26,prices,SCMN.SW,1,7156,last 2026-11-30
+2026-11-30 23:26,prices,GEBN.SW,1,7187,last 2026-11-30
+2026-11-30 23:26,prices,OERL.SW,1,6566,last 2026-11-30
+2026-11-30 23:26,prices,SCHP.SW,1,8069,last 2026-11-30
+2026-11-30 23:26,prices,ULVR.L,1,9851,last 2026-11-30
+2026-11-30 23:26,prices,BN.PA,1,9775,last 2026-11-30
+2026-11-30 23:26,prices,BVI.PA,1,4887,last 2026-11-30
+2026-11-30 23:26,prices,ITRK.L,1,6226,last 2026-11-30
+2026-11-30 23:26,prices,DTE.DE,1,7693,last 2026-11-30
+2026-11-30 23:26,prices,KPN.AS,1,8165,last 2026-11-30
+2026-11-30 23:26,prices,SIKA.SW,1,8071,last 2026-11-30
+2026-11-30 23:26,prices,VIB3.DE,1,7087,last 2026-11-30
+2026-11-30 23:26,prices,BOY.L,1,9851,last 2026-11-30
+2026-11-30 23:26,prices,^SSMI,1,9055,last 2026-11-30
+2026-11-30 23:26,prices,^SSHI,1,3448,last 2026-11-30
+2026-11-30 23:26,prices,URTH,1,3742,last 2026-11-30
+2026-11-30 23:26,prices,^STOXX50E,1,4931,last 2026-11-27
+2026-11-30 23:27,prices,^GSPC,1,24846,last 2026-11-30
+2026-11-30 23:27,prices,GC=F,1,6588,last 2026-11-30
+2026-11-30 23:27,prices,CHF=X,1,6033,last 2026-11-30
+2026-11-30 23:27,prices,EURCHF=X,1,6190,last 2026-11-30
+2026-11-30 23:27,prices,GBPCHF=X,1,6025,last 2026-11-30
+2026-11-30 23:27,prices,^VIX,1,9299,last 2026-11-30
+2026-11-30 23:27,prices,^MOVE,1,5946,last 2026-11-30
+2026-11-30 23:27,prices,HYG,1,4942,last 2026-11-30
+2026-11-30 23:27,prices,IEF,1,6124,last 2026-11-30
+2026-11-30 23:27,prices,SPY,1,8517,last 2026-11-30
+2026-11-30 23:27,prices,RSP,1,5934,last 2026-11-30
+2026-11-30 23:27,prices,IWM,1,6667,last 2026-11-30
+2026-11-30 23:27,prices,IWD,1,6667,last 2026-11-30
+2026-11-30 23:27,prices,IWF,1,6667,last 2026-11-30
+2026-11-30 23:27,prices,HG=F,1,6592,last 2026-11-30
+2026-11-30 23:27,risk,derived,1,21,21 factor regressions
+2026-11-30 23:27,regime,cape models,1,1871,ECY model R2 0.33; EY model R2 0.25
+2026-11-30 23:27,regime,summary,1,21,"Late cycle: valuation expensive, fragility medium"
+2026-11-30 23:27,scores,NESN.SW,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,SGSN.SW,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,SCMN.SW,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:27,scores,GEBN.SW,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,OERL.SW,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:27,scores,SCHP.SW,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,ULVR.L,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,BN.PA,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:27,scores,BVI.PA,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,ITRK.L,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,DTE.DE,1,1,"Burry candidate: cheap and clean; needs a catalyst, small size"
+2026-11-30 23:27,scores,KPN.AS,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:27,scores,SIKA.SW,1,1,"Wonderful business, wait for the price"
+2026-11-30 23:27,scores,VIB3.DE,1,1,Pass: neither great nor cheap enough
+2026-11-30 23:27,scores,BOY.L,1,1,Pass: neither great nor cheap enough
