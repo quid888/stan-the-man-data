@@ -1,5 +1,5 @@
 period,run_utc,current,7daysAgo,30daysAgo,60daysAgo,90daysAgo,currency,methodology
-0q,2026-11-28 06:16,,,,,,EUR,normalized
-+1q,2026-11-28 06:16,,,,,,EUR,normalized
-0y,2026-11-28 06:16,3.25452,3.25531,3.23533,3.23539,3.22531,EUR,normalized
-+1y,2026-11-28 06:16,3.49522,3.49346,3.45179,3.44452,3.44767,EUR,normalized
+0q,2026-12-05 06:17,,,,,,EUR,normalized
++1q,2026-12-05 06:17,,,,,,EUR,normalized
+0y,2026-12-05 06:17,3.25217,3.25452,3.25371,3.23515,3.22453,EUR,normalized
++1y,2026-12-05 06:17,3.49398,3.49522,3.49094,3.4444,3.44516,EUR,normalized
