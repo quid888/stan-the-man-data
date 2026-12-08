@@ -1,2 +1,2 @@
 run_utc,valuation_state,cape_percentile,excess_cape_yield,expected_us_real_10y,expected_band_low,expected_band_high,recession_prob_12m,fragility,fragility_state,frag_recession,frag_volatility,frag_credit,frag_trend,frag_concentration,regime,action,required_margin_of_safety,hurdle_real,hurdle_nominal_chf,required_return_floor,concentration_premium,ch_inflation
-2026-12-07 23:21,expensive,97.8,0.96,2.99,-1.78,4.25,16.7,45.9,medium,16.8,57.9,55.5,66.7,32.8,Late cycle,Lower half of the equity band; new buys only with a wide margin of safety,30,5.99,6.99,7.0,3.0,1.0
+2026-12-08 23:18,expensive,97.8,0.96,2.99,-1.78,4.25,16.7,44.0,medium,16.8,48.9,52.6,66.7,34.9,Late cycle,Lower half of the equity band; new buys only with a wide margin of safety,30,5.99,6.99,7.0,3.0,1.0
