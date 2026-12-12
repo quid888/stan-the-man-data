@@ -1,5 +1,5 @@
 period,run_utc,current,7daysAgo,30daysAgo,60daysAgo,90daysAgo,currency,methodology
-0q,2026-12-05 06:19,,,,,,GBP,normalized
-+1q,2026-12-05 06:19,,,,,,GBP,normalized
-0y,2026-12-05 06:19,0.49927,0.49927,0.49927,0.49926,0.49782,GBP,normalized
-+1y,2026-12-05 06:19,0.56807,0.56807,0.56807,0.56807,0.56813,GBP,normalized
+0q,2026-12-12 06:46,,,,,,GBP,normalized
++1q,2026-12-12 06:46,,,,,,GBP,normalized
+0y,2026-12-12 06:46,0.49927,0.49927,0.49927,0.49926,0.49782,GBP,normalized
++1y,2026-12-12 06:46,0.56807,0.56807,0.56807,0.56807,0.56813,GBP,normalized

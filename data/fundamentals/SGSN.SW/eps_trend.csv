@@ -1,5 +1,5 @@
 period,run_utc,current,7daysAgo,30daysAgo,60daysAgo,90daysAgo,currency,methodology
-0q,2026-12-05 06:16,,,,,,CHF,normalized
-+1q,2026-12-05 06:16,,,,,,CHF,normalized
-0y,2026-12-05 06:16,4.1945,4.19429,4.19117,4.13201,4.1159,CHF,normalized
-+1y,2026-12-05 06:16,4.57531,4.57508,4.56999,4.50584,4.46069,CHF,normalized
+0q,2026-12-12 06:44,,,,,,CHF,normalized
++1q,2026-12-12 06:44,,,,,,CHF,normalized
+0y,2026-12-12 06:44,4.1945,4.19429,4.19117,4.13201,4.1159,CHF,normalized
++1y,2026-12-12 06:44,4.57534,4.57508,4.56999,4.50584,4.46069,CHF,normalized

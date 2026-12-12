@@ -1,5 +1,5 @@
 period,run_utc,avg,low,high,yearAgoEps,numberOfAnalysts,growth,currency,methodology
-0q,2026-12-05 06:16,,,,,,,CHF,normalized
-+1q,2026-12-05 06:16,,,,,,,CHF,normalized
-0y,2026-12-05 06:16,4.50271,4.10897,4.64087,4.42,21.0,0.0187,CHF,normalized
-+1y,2026-12-05 06:16,4.77931,4.6,4.91994,4.50271,16.0,0.0614,CHF,normalized
+0q,2026-12-12 06:44,,,,,,,CHF,normalized
++1q,2026-12-12 06:44,,,,,,,CHF,normalized
+0y,2026-12-12 06:44,4.50293,4.10897,4.64087,4.42,21.0,0.0188,CHF,normalized
++1y,2026-12-12 06:44,4.77381,4.6,4.91994,4.50293,17.0,0.0602,CHF,normalized
