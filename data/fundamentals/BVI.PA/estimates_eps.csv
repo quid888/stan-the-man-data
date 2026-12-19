@@ -1,5 +1,5 @@
 period,run_utc,avg,low,high,yearAgoEps,numberOfAnalysts,growth,currency,methodology
-0q,2026-12-12 06:45,,,,,,,EUR,normalized
-+1q,2026-12-12 06:45,,,,,,,EUR,normalized
-0y,2026-12-12 06:45,1.49599,1.37634,1.6,1.42,15.0,0.0535,EUR,normalized
-+1y,2026-12-12 06:45,1.61999,1.4118,1.78,1.49599,15.0,0.0829,EUR,normalized
+0q,2026-12-19 10:52,,,,,,,EUR,normalized
++1q,2026-12-19 10:52,,,,,,,EUR,normalized
+0y,2026-12-19 10:52,1.48299,1.35,1.58,1.42,15.0,0.0444,EUR,normalized
++1y,2026-12-19 10:52,1.60724,1.4118,1.77,1.48299,15.0,0.0838,EUR,normalized
